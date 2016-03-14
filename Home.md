@@ -13,4 +13,10 @@ When or why would you use EtherCalc? Here are a few scenarios.
 * Students mutual-grading:  What does each student think of each other's exercises or projects?
 * ...
 
+## Tips and tricks
+### Get a cell value from an other sheet.
+_Example, I have two sheets named sheet1 and sheet2 and I want to display cell A1's value from sheet1 in the sheet2's cell B3._
+1. Go to cell B3 in sheet2 
+2. type this formula: `="sheet1"!A1`
+
 
