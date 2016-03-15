@@ -22,6 +22,6 @@ _Example, I have two sheets named sheet1 and sheet2 and I want to display cell A
 _Example, I want a cell B2 to turn either green if the value in cell A1 is foo; if not turn red._
 1. Go to cell B2
 2. In the menu/format/format/text choose "HTML" and save for this cell 
-3. Then type this formula: `=if(A1="foo","<span style=""background-color:rgb(81,184,72);color:rgb(81,184,72)"">_______</span>","<span style=""background-color:rgb(226,86,43);color:rgb(226,86,43)"">_______</span>")`
-
-
+3. Then type this formula: 
+`=if(A1="foo","<span style=""background-color:rgb(81,184,72);color:rgb(81,184,72)"">_______</span>","<span style=""background-color:rgb(226,86,43);color:rgb(226,86,43)"">_______</span>")`
+So how does it work? Your IF function checks A1's value and gives you two possible output each of them being a simple text string made of underscores. The only subtility here is that we specify both pen color and background color to be the same (either green or red) so as it looks like the cell is filled either in red or in green. This is a workaround since there is no current straitforward function to set an empty cell's background color. 
