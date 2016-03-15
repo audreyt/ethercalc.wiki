@@ -15,13 +15,19 @@ When or why would you use EtherCalc? Here are a few scenarios.
 
 ## Tips and tricks
 ### Use a cell value from an other sheet.
+  
 _Example, I have two sheets named sheet1 and sheet2 and I want to display cell A1's value from sheet1 in the sheet2's cell B3._
+
 1. Go to cell B3 in sheet2 
-2. type this formula: `="sheet1"!A1`
+2. type this formula:`="sheet1"!A1`
+  
 ### Color a cell depending of its value (aka Conditional Formating) .
-_Example, I want a cell B2 to turn either green if the value in cell A1 is foo; if not turn red._
+  
+_Example, I want a cell B2 to turn green if its value is foo; or else to be red._
+
 1. Go to cell B2
 2. In the menu/format/format/text choose "HTML" and save for this cell 
 3. Then type this formula: 
 `=if(A1="foo","<span style=""background-color:rgb(81,184,72);color:rgb(81,184,72)"">_______</span>","<span style=""background-color:rgb(226,86,43);color:rgb(226,86,43)"">_______</span>")`
+
 So how does it work? Your IF function checks A1's value and gives you two possible output each of them being a simple text string made of underscores. The only subtility here is that we specify both pen color and background color to be the same (either green or red) so as it looks like the cell is filled either in red or in green. This is a workaround since there is no current straitforward function to set an empty cell's background color. 
