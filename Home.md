@@ -36,4 +36,4 @@ You can use any html formatting! See e.g.: http://www.w3schools.com/html/html_fo
 
 ## Syntax
 
-Please see [Socialtext Syntax](https://www.socialtext.net/help/wikitext_syntax))
+Please see [Socialtext Syntax](https://www.socialtext.net/help/wikitext_syntax)
