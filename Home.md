@@ -33,3 +33,7 @@ _Example, I want a cell B2 to turn green if its value is foo; or else to be red.
 So how does it work? Your IF function checks A1's value and gives you two possible output each of them being a simple text string made of underscores. The only subtility here is that we specify both pen color and background color to be the same (either green or red) so as it looks like the cell is filled either in red or in green. This is a workaround since there is no current straitforward function to set an empty cell's background color. 
 
 You can use any html formatting! See e.g.: http://www.w3schools.com/html/html_formatting.asp 
+
+## Syntax
+
+Please see [Socialtext Syntax](https://www.socialtext.net/help/wikitext_syntax))
