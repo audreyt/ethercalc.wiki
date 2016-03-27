@@ -24,7 +24,7 @@ For text cells, ethercalc supports a rich set of formatting directives even in i
 * bold: `the point is *collaboration*`
 * italic: `the point is _collaboration_`
 * strikethrough: `can I -haz- cheezburger`
-* teletype: `it reads `SOS``
+* teletype: `it reads ``SOS`` ` (backquote character)
 * horizontal line: `--` (two or more dashes at the very beginning of the cell's text)
 * header text of various levels: `^^Section 4` (one or more caret characters at the very beginning of the cell's text)
 * hyperlink: `Leonard Nimoy as "Spock"<https://en.wikipedia.org/wiki/Spock>`
