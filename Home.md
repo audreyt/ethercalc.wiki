@@ -13,6 +13,15 @@ When or why would you use EtherCalc? Here are a few scenarios.
 * Students mutual-grading:  What does each student think of each other's exercises or projects?
 * ...
 
+## Syntax
+
+As a spreadsheet, ethercalc accepts the following in a cell:
+* mathematical formulae or other functions beginning with "=", e.g. `=sqrt(3)/2`, `=if(1+1<0, 'surprise!', 'ok')`, ...
+* date of the form (by default) "mm/dd/yyyy" where yyyy>=1900, e.g. `12/25/2016`
+* texts beginning with "'", e.g. `'hello world`
+
+For more advanced editing, please see [the parser](https://github.com/audreyt/ethercalc/blob/master/third-party/wikiwyg/lib/Document/Parser/Wikitext.js), which is modeled after [Socialtext Syntax](https://www.socialtext.net/help/wikitext_syntax).
+
 ## Tips and tricks
 ### Use a cell value from an other sheet.
   
@@ -34,6 +43,3 @@ So how does it work? Your IF function checks A1's value and gives you two possib
 
 You can use any html formatting! See e.g.: http://www.w3schools.com/html/html_formatting.asp 
 
-## Syntax
-
-Please see [Socialtext Syntax](https://www.socialtext.net/help/wikitext_syntax)
