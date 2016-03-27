@@ -29,8 +29,9 @@ For text cells, ethercalc supports a rich set of formatting directives even in i
 * header text of various levels: `^^Section 4` (one or more caret characters at the very beginning of the cell's text)
 * hyperlink: `Leonard Nimoy as "Spock"<https://en.wikipedia.org/wiki/Spock>`
 
-
 For more advanced editing, please see [the parser](https://github.com/audreyt/ethercalc/blob/master/third-party/wikiwyg/lib/Document/Parser/Wikitext.js), which is modeled after [Socialtext Syntax](https://www.socialtext.net/help/wikitext_syntax).
+
+For even richer formatting options such as color text/background, you can select a range of cells, switch to the format tab, and change format:text from "default" to "html". Then you can type html syntax such as `'<span style="color:red; background:yellow">hello</span>` in your cells. See e.g.: http://www.w3schools.com/html/html_formatting.asp 
 
 ## Tips and tricks
 ### Use a cell value from another sheet.
@@ -51,5 +52,4 @@ _Example, I want a cell B2 to turn green if its value is foo; or else to be red.
 
 So how does it work? Your IF function checks A1's value and gives you two possible output each of them being a simple text string made of underscores. The only subtility here is that we specify both pen color and background color to be the same (either green or red) so as it looks like the cell is filled either in red or in green. This is a workaround since there is no current straitforward function to set an empty cell's background color. 
 
-You can use any html formatting! See e.g.: http://www.w3schools.com/html/html_formatting.asp 
 
