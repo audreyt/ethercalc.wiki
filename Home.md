@@ -16,11 +16,11 @@ When or why would you use EtherCalc? Here are a few scenarios.
 ## Syntax
 
 As a spreadsheet, ethercalc accepts the following in a cell:
-* mathematical formulae or other functions beginning with the equal sign `=`, e.g. `=sqrt(3)/2`, `=if(1+1<0, 'surprise!', 'ok')`, ...
+* mathematical formulae or other functions beginning with the equal sign `=`, e.g. `=sqrt(3)/2`, `=if(1+1<0, 'surprise!', 'ok')`, ... See [OpenFormula](https://en.wikipedia.org/wiki/OpenFormula) and the SocialCalc.Formula.FunctionList variable in [the source code](https://github.com/audreyt/ethercalc/blob/master/formula1.js) for the complete list of formulas it supports.
 * date of the form (by default) `mm/dd/yyyy` where yyyy>=1900, e.g. `12/25/2016`
 * texts beginning with the single quote character `'`, e.g. `'hello world`
 
-For text cells, ethercalc supports a rich set of formatting directives even in its default formatting option, including:
+For text cells, ethercalc supports the following formatting directives in its "default" formatting option:
 * bold: `the point is *collaboration*`
 * italic: `the point is _collaboration_`
 * strikethrough: `can I -haz- cheezburger`
