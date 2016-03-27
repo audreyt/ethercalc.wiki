@@ -1,6 +1,6 @@
 # EtherCalc wiki
 
-EtherCalc is the spreadsheet version of wiki, without logins and without editing locks.
+EtherCalc is the spreadsheet equivalent of a wiki document, without logins and without editing locks.
 People can collaborate on a spreadsheet-like page simultaneously.
 It's somewhat a google sheet alternative, open source style.
 
@@ -16,14 +16,24 @@ When or why would you use EtherCalc? Here are a few scenarios.
 ## Syntax
 
 As a spreadsheet, ethercalc accepts the following in a cell:
-* mathematical formulae or other functions beginning with "=", e.g. `=sqrt(3)/2`, `=if(1+1<0, 'surprise!', 'ok')`, ...
-* date of the form (by default) "mm/dd/yyyy" where yyyy>=1900, e.g. `12/25/2016`
-* texts beginning with "'", e.g. `'hello world`
+* mathematical formulae or other functions beginning with the equal sign `=`, e.g. `=sqrt(3)/2`, `=if(1+1<0, 'surprise!', 'ok')`, ...
+* date of the form (by default) `mm/dd/yyyy` where yyyy>=1900, e.g. `12/25/2016`
+* texts beginning with the single quote character `'`, e.g. `'hello world`
+
+For text cells, ethercalc supports a rich set of formatting directives even in its default formatting option, including:
+* bold: `the point is *collaboration*`
+* italic: `the point is _collaboration_`
+* strikethrough: `can I -haz- cheezburger`
+* teletype: `it reads `SOS``
+* horizontal line: `--` (two or more dashes at the very beginning of the cell's text)
+* header text of various levels: `^^Section 4` (one or more caret characters at the very beginning of the cell's text)
+* hyperlink: `Leonard Nimoy as "Spock"<https://en.wikipedia.org/wiki/Spock>`
+
 
 For more advanced editing, please see [the parser](https://github.com/audreyt/ethercalc/blob/master/third-party/wikiwyg/lib/Document/Parser/Wikitext.js), which is modeled after [Socialtext Syntax](https://www.socialtext.net/help/wikitext_syntax).
 
 ## Tips and tricks
-### Use a cell value from an other sheet.
+### Use a cell value from another sheet.
   
 _Example, I have two sheets named sheet1 and sheet2 and I want to display cell A1's value from sheet1 in the sheet2's cell B3._
 
