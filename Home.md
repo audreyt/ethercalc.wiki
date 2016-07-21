@@ -65,6 +65,8 @@ You screen will be split in three parts. To the left, the form as it will be ren
 
 To create an input field, go in a cell and write `=TEXTBOX("some text")`. Note that you can't use `=TEXTBOX("")`, you have to put some text (but it can be a single space).
 
+Have a look at the other form possibilities by clicking on the "Fx" button, ""Regarder les autres possibilités de formulaire en cliquant sur le bouton "Fx", "Button & Input" section.
+
 To create a submit button, go in a cell and write `=submit("send")` (you can put any text you want).
 
 To get the form link to share, click on the "Form" tab of your calc, then on the "Live form" button. It will redirect you to your form: you only have to share that page's URL.
