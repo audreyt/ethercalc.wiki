@@ -77,6 +77,8 @@ Pour obtenir les résultats de votre formulaire, il suffit d'ajouter `_formdata/
 
 **Attention !** Il est aisé de retrouver l'URL des résultats ou du calc de départ depuis l'URL du formulaire. Ne l'utilisez pas pour récolter des données privées !
 
+**Attention ! (le retour)** Il y a actuellement [un problème](https://github.com/audreyt/ethercalc/issues/383) avec les formulaires sur Ethercalc : les champs perdent le focus après chaque frappe de touche.
+
 ### Davantage d'astuces qui viennent des archives des problèmes rencontrés
 
 * [Installer dans un répertoire non-standard (non-root)](https://github.com/audreyt/ethercalc/issues/333)
