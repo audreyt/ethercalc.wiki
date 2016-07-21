@@ -73,7 +73,7 @@ Pour créer un bouton d'envoi des données du formulaire, allez dans une case et
 
 Pour obtenir le lien du formulaire à partager, cliquez sur l'onglet "Form" de votre calc puis sur le bouton "Live form". Cela vous amènera sur votre formulaire : vous n'aurez plus qu'à partager l'URL de cette page.
 
-Pour obtenir les résultats de votre formulaire, il suffit d'ajouter `_formdata/view` à la fin de l'URL de votre calc (qui devient donc <https://calc.exemple.org/truc_formdata/view>.
+Pour obtenir les résultats de votre formulaire, il suffit d'ajouter `_formdata/view` à la fin de l'URL de votre calc (qui devient donc <https://calc.exemple.org/truc_formdata/view>).
 
 **Attention !** Il est aisé de retrouver l'URL des résultats ou du calc de départ depuis l'URL du formulaire. Ne l'utilisez pas pour récolter des données privées !
 
