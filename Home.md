@@ -55,6 +55,24 @@ _Example, I want a cell B2 to turn green if its value is foo; or else to be red.
 
 So how does it work? Your IF function checks A1's value and gives you two possible output each of them being a simple text string made of underscores. The only subtility here is that we specify both pen color and background color to be the same (either green or red) so as it looks like the cell is filled either in red or in green. This is a workaround since there is no current straitforward function to set an empty cell's background color. 
 
+### Create a form
+
+Say you have a calc named `foo`, which URL is <https://calc.example.org/foo>.
+
+You can create a form by adding `/appeditor` to your URL (which become <https://calc.example.org/foo/appeditor>).
+
+You screen will be split in three parts. To the left, the form as it will be rendered, to the right, your calc, which will be used to create the form, and at the bottom, the results from the form.
+
+To create an input field, go in a cell and write `=TEXTBOX("some text")`. Note that you can't use `=TEXTBOX("")`, you have to put some text (but it can be a single space).
+
+To create a submit button, go in a cell and write `=submit("send")` (you can put any text you want).
+
+To get the form link to share, click on the "Form" tab of your calc, then on the "Live form" button. It will redirect you to your form: you only have to share that page's URL.
+
+To get the results of your form, add `_formdata/view` at the end of your calc's URL (which become <https://calc.example.org/foo_formdata/view>).
+
+**Warning** It's easy to get the results page's URL or the original calc's URL from the form URL. Don't use it to get private datas!
+
 ### More Tips from the Issue Archive
 
 * [Installing into a non-standard (non-root) directory](https://github.com/audreyt/ethercalc/issues/333)
