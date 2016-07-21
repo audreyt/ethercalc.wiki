@@ -4,6 +4,8 @@ EtherCalc est l'équivalent d'un wiki pour les feuilles de calcul, sans identifi
 Les utilisateurs peuvent collaborer simultanément sur une page comparable à une feuille de calcul.
 C'est une sorte d'alternative libre et open source aux feuilles de calcul de Google.
 
+La version anglaise est [ici](Home)
+
 ## Usages
 
 Quand et pourquoi se servir d'EtherCalc ? Voici quelques cas de figure.
