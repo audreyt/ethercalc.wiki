@@ -55,7 +55,6 @@ _Par exemple, je veux que la cellule B2 devienne verte si sa valeur est truc ; e
 2. dans le menu format /format/texte, choisir « HTML » et enregistrer pour cette cellule (« Enregistrer les paramètres de : B2 ») ;
 3. puis taper cette formule :
 `=if(A1="truc","<span style=""background-color:rgb(81,184,72);color:rgb(81,184,72)"">_______</span>","<span style=""background-color:rgb(226,86,43);color:rgb(226,86,43)"">_______</span>")`
-/* on pourrait utiliser des espaces insécables pour éviter de définir la couleur du texte, mais tout le monde ne sait pas les faire ;-) */
 
 Alors, comment cela fonctionne-t-il ? Votre fonction IF (« SI » en anglais) regarde la valeur de la cellule A1 et vous donne deux résultats possibles qui sont tous les deux de simples textes formés de tirets bas. La seule subtilité ici est que nous fixons la même couleur pour le texte et le fond de la cellule (soit vert soit rouge) de telle manière que la cellule apparaisse comme remplie soit de rouge soit de vert. C'est une bidouille puisqu'il n'y a pas actuellement de moyen direct de définir la couleur de fond d'une cellule.
 
