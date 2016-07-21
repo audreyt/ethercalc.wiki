@@ -59,6 +59,24 @@ _Par exemple, je veux que la cellule B2 devienne verte si sa valeur est truc ; e
 
 Alors, comment cela fonctionne-t-il ? Votre fonction IF (« SI » en anglais) regarde la valeur de la cellule A1 et vous donne deux résultats possibles qui sont tous les deux de simples textes formés de tirets bas. La seule subtilité ici est que nous fixons la même couleur pour le texte et le fond de la cellule (soit vert soit rouge) de telle manière que la cellule apparaisse comme remplie soit de rouge soit de vert. C'est une bidouille puisqu'il n'y a pas actuellement de moyen direct de définir la couleur de fond d'une cellule.
 
+### Créer un formulaire
+
+Mettons que vous un calc nommé `truc`, dont l'URL est <https://calc.exemple.org/truc>.
+
+Vous pouvez créer un formulaire en ajoutant `/appeditor` à votre URL (qui devient donc <https://calc.exemple.org/truc/appeditor>.
+
+Votre écran sera alors découpé en 3. À gauche, le rendu du formulaire, à droite, votre calc, qui servira à créer le formulaire, et en bas le calc contenant les données envoyées via le formulaire.
+
+Pour créer un champ à remplir, allez dans une case et entrez `=TEXTBOX("du texte")`. Notez que vous ne pouvez pas utiliser `=TEXTBOX("")`, il faut y mettre du texte (cela peut être une simple espace).
+
+Pour créer un bouton d'envoi des données du formulaire, allez dans une case et entrez `=submit("envoyer")` (mettez ce que vous voulez comme texte pour le bouton.
+
+Pour obtenir le lien du formulaire à partager, cliquez sur l'onglet "Form" de votre calc puis sur le bouton "Live form". Cela vous amènera sur votre formulaire : vous n'aurez plus qu'à partager l'URL de cette page.
+
+Pour obtenir les résultats de votre formulaire, il suffit d'ajouter `_formdata/view` à la fin de l'URL de votre calc (qui devient donc <https://calc.exemple.org/truc_formdata/view>.
+
+**Attention !** Il est aisé de retrouver l'URL des résultats ou du calc de départ depuis l'URL du formulaire. Ne l'utilisez pas pour récolter des données privées !
+
 ### Davantage d'astuces qui viennent des archives des problèmes rencontrés
 
 * [Installer dans un répertoire non-standard (non-root)](https://github.com/audreyt/ethercalc/issues/333)
