@@ -69,6 +69,8 @@ Votre écran sera alors découpé en 3. À gauche, le rendu du formulaire, à dr
 
 Pour créer un champ à remplir, allez dans une case et entrez `=TEXTBOX("du texte")`. Notez que vous ne pouvez pas utiliser `=TEXTBOX("")`, il faut y mettre du texte (cela peut être une simple espace).
 
+Regarder les autres possibilités de formulaire en cliquant sur le bouton "Fx", section "Bouton & saisie".
+
 Pour créer un bouton d'envoi des données du formulaire, allez dans une case et entrez `=submit("envoyer")` (mettez ce que vous voulez comme texte pour le bouton.
 
 Pour obtenir le lien du formulaire à partager, cliquez sur l'onglet "Form" de votre calc puis sur le bouton "Live form". Cela vous amènera sur votre formulaire : vous n'aurez plus qu'à partager l'URL de cette page.
