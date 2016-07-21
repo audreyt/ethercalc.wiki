@@ -4,6 +4,8 @@ EtherCalc is the spreadsheet equivalent of a wiki document, without logins and w
 People can collaborate on a spreadsheet-like page simultaneously.
 It's somewhat a google sheet alternative, open source style.
 
+Read french version [here](HomeFr).
+
 ## Use Cases
 
 When or why would you use EtherCalc? Here are a few scenarios.
