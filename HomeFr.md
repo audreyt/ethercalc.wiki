@@ -63,7 +63,7 @@ Alors, comment cela fonctionne-t-il ? Votre fonction IF (« SI » en anglais) re
 
 Mettons que vous un calc nommé `truc`, dont l'URL est <https://calc.exemple.org/truc>.
 
-Vous pouvez créer un formulaire en ajoutant `/appeditor` à votre URL (qui devient donc <https://calc.exemple.org/truc/appeditor>.
+Vous pouvez créer un formulaire en ajoutant `/appeditor` à votre URL (qui devient donc <https://calc.exemple.org/truc/appeditor>).
 
 Votre écran sera alors découpé en 3. À gauche, le rendu du formulaire, à droite, votre calc, qui servira à créer le formulaire, et en bas le calc contenant les données envoyées via le formulaire.
 
