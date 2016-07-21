@@ -71,7 +71,9 @@ To get the form link to share, click on the "Form" tab of your calc, then on the
 
 To get the results of your form, add `_formdata/view` at the end of your calc's URL (which become <https://calc.example.org/foo_formdata/view>).
 
-**Warning** It's easy to get the results page's URL or the original calc's URL from the form URL. Don't use it to get private datas!
+**Warning!** It's easy to get the results page's URL or the original calc's URL from the form URL. Don't use it to get private datas!
+
+**Warning! (part 2)** There's currently [an issue](https://github.com/audreyt/ethercalc/issues/383) with forms on Ethercalc: the input fields lose focus after each keystroke.
 
 ### More Tips from the Issue Archive
 
