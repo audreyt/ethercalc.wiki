@@ -77,6 +77,10 @@ To get the results of your form, add `_formdata/view` at the end of your calc's 
 
 **Warning! (part 2)** There's currently [an issue](https://github.com/audreyt/ethercalc/issues/383) with forms on Ethercalc: the input fields lose focus after each keystroke.
 
+### Export
+
+You can export your calc in CSV or XLSX format by appending  `.csv` ou `.xlsx` at the end of your calc's URL (<https://calc.example.org/foo.csv>).
+
 ### More Tips from the Issue Archive
 
 * [Installing into a non-standard (non-root) directory](https://github.com/audreyt/ethercalc/issues/333)
