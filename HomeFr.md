@@ -80,6 +80,10 @@ Pour obtenir les résultats de votre formulaire, il suffit d'ajouter `_formdata/
 
 **Attention ! (le retour)** Il y a actuellement [un problème](https://github.com/audreyt/ethercalc/issues/383) avec les formulaires sur Ethercalc : les champs perdent le focus après chaque frappe de touche.
 
+### Export
+
+Vous pouvez exporter votre calc au format CSV ou XLSX en ajoutant `.csv` ou `.xlsx` à la fin de l'URL de votre calc (<https://calc.exemple.org/truc.csv>).
+
 ### Davantage d'astuces qui viennent des archives des problèmes rencontrés
 
 * [Installer dans un répertoire non-standard (non-root)](https://github.com/audreyt/ethercalc/issues/333)
