@@ -83,8 +83,8 @@ Summary:
 
 - Master Template <https://calc.example.org/foo>
 - Form:  <https://calc.example.org/foo/form>
-- submitted data: <https://calc.example.org/foo_formdata
-- Master form view: <https://calc.example.org/foo/app
+- submitted data: <https://calc.example.org/foo_formdata>
+- Master form view: <https://calc.example.org/foo/app>
 
 
 
