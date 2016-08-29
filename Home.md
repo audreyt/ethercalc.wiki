@@ -65,7 +65,7 @@ You can add '/form' to show the form - e.g. <https://calc.example.org/foo/form>
 
 You screen will be split in three parts. To the left, the form as it will be rendered, to the right, your calc, which will be used to create the form, and at the bottom, the results from the form.
 
-To create an input field, go in a cell and write `=TEXTBOX("some text")`. Note that you can't use `=TEXTBOX("")`, you have to put some text (but it can be a single space).
+To create an input field, go in a cell and write `=TEXTBOX("some text")`. Note that you can't use `=TEXTBOX("")`, you have to put the quotes, but the content can be blank.
 
 Have a look at the other form possibilities by clicking on the "Fx" button on the spreadsheet, and selecting "Button & Input" section.
 
