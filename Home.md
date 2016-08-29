@@ -61,11 +61,13 @@ Say you have a calc named `foo`, which URL is <https://calc.example.org/foo>.
 
 You can create a form by adding `/appeditor` to your URL (which become <https://calc.example.org/foo/appeditor>).
 
+You can add '/form' to show the form - e.g. <https://calc.example.org/foo/form> 
+
 You screen will be split in three parts. To the left, the form as it will be rendered, to the right, your calc, which will be used to create the form, and at the bottom, the results from the form.
 
 To create an input field, go in a cell and write `=TEXTBOX("some text")`. Note that you can't use `=TEXTBOX("")`, you have to put some text (but it can be a single space).
 
-Have a look at the other form possibilities by clicking on the "Fx" button, ""Regarder les autres possibilités de formulaire en cliquant sur le bouton "Fx", "Button & Input" section.
+Have a look at the other form possibilities by clicking on the "Fx" button on the spreadsheet, and selecting "Button & Input" section.
 
 To create a submit button, go in a cell and write `=submit("send")` (you can put any text you want).
 
@@ -76,6 +78,15 @@ To get the results of your form, add `_formdata/view` at the end of your calc's 
 **Warning!** It's easy to get the results page's URL or the original calc's URL from the form URL. Don't use it to get private datas!
 
 **Warning! (part 2)** There's currently [an issue](https://github.com/audreyt/ethercalc/issues/383) with forms on Ethercalc: the input fields lose focus after each keystroke.
+
+Summary:
+
+- Master Template <https://calc.example.org/foo>
+- Form:  <https://calc.example.org/foo/form>
+- submitted data: <https://calc.example.org/foo_formdata
+- Master form view: <https://calc.example.org/foo/app
+
+
 
 ### Export
 
