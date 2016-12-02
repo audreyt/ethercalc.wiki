@@ -92,7 +92,7 @@ Summary:
 
 You can export your calc in CSV or XLSX format by appending  `.csv` ou `.xlsx` at the end of your calc's URL (<https://calc.example.org/foo.csv>).
 
-### More Tips from the Issue Archive
+### Links to More Tips
 
 * [Installing into a non-standard (non-root) directory](https://github.com/audreyt/ethercalc/issues/333)
 * [readonly URL](https://github.com/audreyt/ethercalc/issues/332)
