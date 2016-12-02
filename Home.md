@@ -97,4 +97,5 @@ You can export your calc in CSV or XLSX format by appending  `.csv` ou `.xlsx` a
 * [Installing into a non-standard (non-root) directory](https://github.com/audreyt/ethercalc/issues/333)
 * [readonly URL](https://github.com/audreyt/ethercalc/issues/332)
 
+Please also see [the ethercalc Q&A for Stack Exchange Web Applications](http://webapps.stackexchange.com/questions/tagged/ethercalc)
 
