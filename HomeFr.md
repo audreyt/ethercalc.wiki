@@ -87,10 +87,14 @@ Vous pouvez exporter votre calc au format CSV ou XLSX en ajoutant `.csv` ou `.xl
 ### Utiliser une cellule dans une condition de formule
 
 Pour utiliser le contenu d'une cellule comme condition d'égalité avec une **correspondance...**
+
 **...exacte** : `"="&A1`   _exemple :_ `SUMIF(B:B,"="&A1,C:C)`  la fonction saura faire la différence si vous avez écrit en A1 la valeur `Bonj` entre la valeur `Bonj` et la valeur `Bonjour` dans la colonne B
+
 **...partielle** : `A1`    _exemple :_ `SUMIF(B:B,A1,C:C)`  la fonction **ne** saura **pas** faire la différence si vous avez écrit en A1 la valeur `Bonj` entre la valeur `Bonj` et la valeur `Bonjour` dans la colonne B
 
+
 Note : Il est a précisé que la correspondance partielle fonctionne en pseudo-code de la manière suivante : _commence par_ et non _contient_.
+
 _Exemple :_ `SUMIF(B:B,A1,C:C)`  la fonction **ne** saura **pas** faire la différence si vous avez écrit en A1 la valeur `Bonj` entre la valeur `Bonj` et la valeur `Bonjour` dans la colonne B **mais** fera la différence entre la valeur `Bonj` et la valeur `ABonj` dans la colonne B.
 
 ### Davantage d'astuces qui viennent des archives des problèmes rencontrés
