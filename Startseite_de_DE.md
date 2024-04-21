@@ -1,5 +1,6 @@
-[WiP, will start soon!]  
-# EtherCalc Wiki
+[WiP, will be continued soon!]  
+  
+# EtherCalc-Wiki Deutsch
 
 EtherCalc ist das Tabellenkalkulations-Äquivalent eines Wiki-Dokuments; man kann das Dokument ohne Anmeldungen und ohne Bearbeitungssperren lesen und bearbeiten. Mehrere Personen können gleichzeitig an einer Tabellenkalkulationsseite zusammenarbeiten.
 Es handelt sich in gewisser Weise um eine _[Google Sheets](https://de.wikipedia.org/wiki/Google_Tabellen)_-Alternative als [Open-Source](https://de.wikipedia.org/wiki/Open_Source).
@@ -89,6 +90,11 @@ Summary:
 ### Export
 
 You can export your calc in CSV or XLSX format by appending  `.csv` ou `.xlsx` at the end of your calc's URL (<https://calc.example.org/foo.csv>).
+
+### ("Überschrifts-") Zeilen und Spalten fixieren  
+![Anleitung als Grafik](https://suniversum.de/media/cosinnus_files/image_thumbnails/948f60814c2f3ed37f8363ecdc50e31408b409bc_original.png)  
+<!-- Ich kann auch die reinen Screenshots ohne Erläuterungstext zur Verfügung stellen! -->
+
 
 ### Links to More Tips
 
