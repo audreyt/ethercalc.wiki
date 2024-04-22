@@ -17,7 +17,7 @@ Wann oder warum sollten Sie EtherCalc verwenden? Hier sind ein paar Szenarien.
 
 ## Syntax
 
-Die Tabellenkalkulation akzeptiert ethercalc folgendes in einer Zelle:
+Die Tabellenkalkulation _ethercalc_ akzeptiert folgendes in einer Zelle:
 * mathematische Formeln oder andere Funktionen, die mit dem Gleichheitszeichen beginnen `=`, Beispielsweise `=sqrt(3)/2`, `=if(1+1<0, 'surprise!', 'ok')`, ... Siehe [OpenFormula](https://en.wikipedia.org/wiki/OpenFormula) und die  SocialCalc.Formula.FunctionList variable in [the source code](https://github.com/marcelklehr/socialcalc/blob/master/formula1.js) für die vollständige Liste der unterstützten Formeln. Certain functions (such as DAVERAGE, DCOUNT, DMAX, DSUM, COUNTIF, SUMIF, ...) require a criteria parameter. The criteria parameter can be either a number (possibly written as a string prefixed by one of the comparison operators <, <=, =, >=, >, <>) or a textual string. A textual string criteria containing either * or ? will be interpreted as an excel wildcard string or as a javascript regular expression.
 * date of the form (by default) `mm/dd/yyyy` where yyyy>=1900, e.g. `12/25/2016`
 * texts beginning with the single quote character `'`, e.g. `'hello world`
