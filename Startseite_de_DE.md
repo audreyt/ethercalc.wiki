@@ -5,20 +5,20 @@
 EtherCalc ist das Tabellenkalkulations-Äquivalent eines Wiki-Dokuments; man kann das Dokument ohne Anmeldungen und ohne Bearbeitungssperren lesen und bearbeiten. Mehrere Personen können gleichzeitig an einer Tabellenkalkulationsseite zusammenarbeiten.
 Es handelt sich in gewisser Weise um eine _[Google Sheets](https://de.wikipedia.org/wiki/Google_Tabellen)_-Alternative als [Open-Source](https://de.wikipedia.org/wiki/Open_Source).
 
-## Use Cases
+## Anwendungsfälle (Beispiele)
 
-When or why would you use EtherCalc? Here are a few scenarios.
+Wann oder warum sollten Sie EtherCalc verwenden? Hier sind ein paar Szenarien.
 
-* Scheduling a meeting without asking via e-mails nor filling one-time  forms: Every participant can see the most up-to-date availability of other members. One can update his/her schedule any number of times. The number of available participants in each time slot can be easily seen.
-* Car pooling arrangement: Who will ride in whose car? How many seats are still available in each car?
-* Students mutual-grading:  What does each student think of each other's exercises or projects?
-* A good communication tool between the Direction of Programs and the Studio in a radio station : the director writes the roadmap in a calc sheet and the technician at the studio can easily follow along and receive the latest modifications without any interaction needed (no required clicks, no required refresh).
+* Planen Sie ein Meeting, ohne per E-Mail zu fragen oder einmalige Formulare auszufüllen: Jeder Teilnehmer kann die aktuelle Verfügbarkeit der anderen Mitglieder sehen. Man kann seinen Zeitplan beliebig oft aktualisieren. Die Anzahl der verfügbaren Teilnehmer in jedem Zeitfenster kann leicht eingesehen werden.
+* Vereinbarung von Fahrgemeinschaften: Wer wird in wessen Auto mitfahren? Wie viele Plätze sind in jedem Auto noch frei?
+* Gegenseitige Benotung der Schüler:  Was halten die Schüler von den Schulaufgaben oder Projekten der anderen?
+* Ein gutes Kommunikationstool zwischen der Programmdirektion und dem Studio eines Radiosenders: Der Direktor schreibt den Alaufplan in ein Kalkulationsblatt, und der Techniker im Studio kann leicht folgen und die neuesten Änderungen erhalten, ohne dass eine Interaktion erforderlich ist (keine Klicks, keine Aktualisierung erforderlich).
 * ...
 
 ## Syntax
 
-As a spreadsheet, ethercalc accepts the following in a cell:
-* mathematical formulae or other functions beginning with the equal sign `=`, e.g. `=sqrt(3)/2`, `=if(1+1<0, 'surprise!', 'ok')`, ... See [OpenFormula](https://en.wikipedia.org/wiki/OpenFormula) and the SocialCalc.Formula.FunctionList variable in [the source code](https://github.com/marcelklehr/socialcalc/blob/master/formula1.js) for the complete list of formulas it supports. Certain functions (such as DAVERAGE, DCOUNT, DMAX, DSUM, COUNTIF, SUMIF, ...) require a criteria parameter. The criteria parameter can be either a number (possibly written as a string prefixed by one of the comparison operators <, <=, =, >=, >, <>) or a textual string. A textual string criteria containing either * or ? will be interpreted as an excel wildcard string or as a javascript regular expression.
+Die Tabellenkalkulation akzeptiert ethercalc folgendes in einer Zelle:
+* mathematische Formeln oder andere Funktionen, die mit dem Gleichheitszeichen beginnen `=`, Beispielsweise `=sqrt(3)/2`, `=if(1+1<0, 'surprise!', 'ok')`, ... Siehe [OpenFormula](https://en.wikipedia.org/wiki/OpenFormula) und die  SocialCalc.Formula.FunctionList variable in [the source code](https://github.com/marcelklehr/socialcalc/blob/master/formula1.js) für die vollständige Liste der unterstützten Formeln. Certain functions (such as DAVERAGE, DCOUNT, DMAX, DSUM, COUNTIF, SUMIF, ...) require a criteria parameter. The criteria parameter can be either a number (possibly written as a string prefixed by one of the comparison operators <, <=, =, >=, >, <>) or a textual string. A textual string criteria containing either * or ? will be interpreted as an excel wildcard string or as a javascript regular expression.
 * date of the form (by default) `mm/dd/yyyy` where yyyy>=1900, e.g. `12/25/2016`
 * texts beginning with the single quote character `'`, e.g. `'hello world`
 
