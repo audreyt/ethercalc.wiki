@@ -18,15 +18,15 @@ Wann oder warum sollten Sie EtherCalc verwenden? Hier sind ein paar Szenarien.
 ## Syntax
 
 Die Tabellenkalkulation _ethercalc_ akzeptiert folgendes in einer Zelle:
-* mathematische Formeln oder andere Funktionen, die mit dem Gleichheitszeichen beginnen `=`, Beispielsweise `=sqrt(3)/2`, `=if(1+1<0, 'surprise!', 'ok')`, ... Siehe [OpenFormula](https://en.wikipedia.org/wiki/OpenFormula) und die  SocialCalc.Formula.FunctionList variable in [the source code](https://github.com/marcelklehr/socialcalc/blob/master/formula1.js) für die vollständige Liste der unterstützten Formeln. Certain functions (such as DAVERAGE, DCOUNT, DMAX, DSUM, COUNTIF, SUMIF, ...) require a criteria parameter. The criteria parameter can be either a number (possibly written as a string prefixed by one of the comparison operators <, <=, =, >=, >, <>) or a textual string. A textual string criteria containing either * or ? will be interpreted as an excel wildcard string or as a javascript regular expression.
-* date of the form (by default) `mm/dd/yyyy` where yyyy>=1900, e.g. `12/25/2016`
-* texts beginning with the single quote character `'`, e.g. `'hello world`
+* mathematische Formeln oder andere Funktionen, die mit dem Gleichheitszeichen beginnen `=`, Beispielsweise `=sqrt(3)/2`, `=if(1+1<0, 'surprise!', 'ok')`, ... Siehe [OpenFormula](https://en.wikipedia.org/wiki/OpenFormula) und die  SocialCalc.Formula.FunctionList variable in [the source code](https://github.com/marcelklehr/socialcalc/blob/master/js/formula1.js) für die vollständige Liste der unterstützten Formeln. Certain functions (such as DAVERAGE, DCOUNT, DMAX, DSUM, COUNTIF, SUMIF, ...) require a criteria parameter. Der Kriterienparameter kann entweder eine Zahl (möglicherweise als Zeichenfolge mit einem der Vergleichsoperatoren <, <=, =, >=, >, <>) oder eine Textzeichenfolge sein. Ein Text-String-Kriterium, das entweder * oder ? enthält, wird als Excel-Wildcard-String oder als regulärer Ausdruck in Javascript interpretiert.
+* Datum im Format (standardmäßig) "mm/tt/jjjj" mit "jjjj>=1900", z. B. "25.12.2016".
+* Texte, die mit dem einfachen Anführungszeichen `'` beginnen, z.B. `'hello world`
 
-For text cells, ethercalc supports the following formatting directives in its "default" formatting option:
-* bold: `the point is *collaboration*`
-* italic: `the point is _collaboration_`
-* strikethrough: `can I -haz- cheezburger`
-* teletype: `it reads ``SOS`` ` (backquote character)
+Für Textzellen unterstützt _ethercalc_ die folgenden Formatierungsanweisungen in seiner "Standard"-Formatierungsoption:
+* Fett: `*es geht um die Zusammenarbeit*`
+* Kursiv: `_es geht um die Zusammenarbeit_`
+* Durchgestrichen: `Kann ich einen Cheezburger -haben-`
+* Teletype (Monospace-Schrift): `it reads ``SOS`` ` (backquote character)
 * horizontal line: `--` (two or more dashes at the very beginning of the cell's text)
 * header text of various levels: `^^Section 4` (one or more caret characters at the very beginning of the cell's text)
 * hyperlink: `Leonard Nimoy as "Spock"<https://en.wikipedia.org/wiki/Spock>`
