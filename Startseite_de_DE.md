@@ -31,7 +31,7 @@ Für Textzellen unterstützt _ethercalc_ die folgenden Formatierungsanweisungen 
 * Unterschiedliche Überschrift-Level: `^^Abschnitt 4` (Ein oder mehr Auslassungszeichen ganz am Anfang des Textes in einer Zelle)
 * Hyperlink: `Leonard Nimoy als "Spock"<https://en.wikipedia.org/wiki/Spock>`
 
-Für Anspruchsvollere Editieraufgaben schau bitte [the parser](https://github.com/audreyt/ethercalc/blob/master/third-party/wikiwyg/lib/Document/Parser/Wikitext.js) an, die der [Socialtext Syntax](https://www.socialtext.net/help/wikitext_syntax)nachempfunden ist.
+Für Anspruchsvollere Editieraufgaben schau bitte [the parser](https://github.com/audreyt/ethercalc/blob/master/third-party/wikiwyg/lib/Document/Parser/Wikitext.js) an, die der [Socialtext Syntax](https://www.socialtext.net/help/wikitext_syntax )nachempfunden ist.
 
 For even richer formatting options such as color text/background, you can select a range of cells, switch to the format tab, and change format:text from "default" to "html". Then you can type html syntax such as `<span style="color:red; background:yellow">hello</span>` in your cells. See e.g.: http://www.w3schools.com/html/html_formatting.asp 
 
