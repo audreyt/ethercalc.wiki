@@ -27,11 +27,11 @@ Für Textzellen unterstützt _ethercalc_ die folgenden Formatierungsanweisungen 
 * Kursiv: `_es geht um die Zusammenarbeit_`
 * Durchgestrichen: `Kann ich einen Cheezburger -haben-`
 * Teletype (Monospace-Schrift): `it reads ``SOS`` ` (backquote character)
-* horizontal line: `--` (two or more dashes at the very beginning of the cell's text)
-* header text of various levels: `^^Section 4` (one or more caret characters at the very beginning of the cell's text)
-* hyperlink: `Leonard Nimoy as "Spock"<https://en.wikipedia.org/wiki/Spock>`
+* Horizontale Linie: `--` (zwei oder mehr Bindestriche ganz am Anfang des Textes in einer Zelle)
+* Unterschiedliche Überschrift-Level: `^^Abschnitt 4` (Ein oder mehr Auslassungszeichen ganz am Anfang des Textes in einer Zelle)
+* Hyperlink: `Leonard Nimoy als "Spock"<https://en.wikipedia.org/wiki/Spock>`
 
-For more advanced editing, please see [the parser](https://github.com/audreyt/ethercalc/blob/master/third-party/wikiwyg/lib/Document/Parser/Wikitext.js), which is modeled after [Socialtext Syntax](https://www.socialtext.net/help/wikitext_syntax).
+Für Anspruchsvollere Editieraufgaben schau bitte [the parser](https://github.com/audreyt/ethercalc/blob/master/third-party/wikiwyg/lib/Document/Parser/Wikitext.js) an, die der [Socialtext Syntax](https://www.socialtext.net/help/wikitext_syntax)nachempfunden ist.
 
 For even richer formatting options such as color text/background, you can select a range of cells, switch to the format tab, and change format:text from "default" to "html". Then you can type html syntax such as `<span style="color:red; background:yellow">hello</span>` in your cells. See e.g.: http://www.w3schools.com/html/html_formatting.asp 
 
