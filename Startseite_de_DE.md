@@ -36,7 +36,7 @@ Für Anspruchsvollere Editieraufgaben schau bitte [the parser](https://github.co
 For even richer formatting options such as color text/background, you can select a range of cells, switch to the format tab, and change format:text from "default" to "html". Then you can type html syntax such as `<span style="color:red; background:yellow">hello</span>` in your cells. See e.g.: http://www.w3schools.com/html/html_formatting.asp 
 
 ## Tips and tricks
-### Use a cell value from another sheet.
+### Nutze den Wert einer Zelle aus einem anderen Tabellenblatt (sheet) – diese Funktion steht nur in importierten EXCEL- oder ähnlichen Tabellenkalkulationen zur Verfügung, da in nativen Ethercalc-Tabellenkalkulationen keine weiteren Tabellenblätter erstellt werden können.
   
 _Example, I have two sheets named sheet1 and sheet2 and I want to display cell A1's value from sheet1 in the sheet2's cell B3._
 
