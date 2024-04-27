@@ -36,12 +36,13 @@ Für Anspruchsvollere Editieraufgaben schau bitte [the parser](https://github.co
 For even richer formatting options such as color text/background, you can select a range of cells, switch to the format tab, and change format:text from "default" to "html". Then you can type html syntax such as `<span style="color:red; background:yellow">hello</span>` in your cells. See e.g.: http://www.w3schools.com/html/html_formatting.asp 
 
 ## Tips and tricks
-### Nutze den Wert einer Zelle aus einem anderen Tabellenblatt (sheet) – diese Funktion steht nur in importierten EXCEL- oder ähnlichen Tabellenkalkulationen zur Verfügung, da in nativen Ethercalc-Tabellenkalkulationen keine weiteren Tabellenblätter erstellt werden können.
+### Nutze den Wert einer Zelle aus einem anderen Tabellenblatt (sheet) 
+(diese Funktion steht nur in importierten EXCEL- oder ähnlichen Tabellenkalkulationen zur Verfügung, da in nativen Ethercalc-Tabellenkalkulationen keine weiteren Tabellenblätter erstellt werden können.
   
-_Example, I have two sheets named sheet1 and sheet2 and I want to display cell A1's value from sheet1 in the sheet2's cell B3._
+#### Beispiel: 2 Tabellen im Dokument mit den Namen _sheet1_ und _sheet2_, und der Wert der Zelle A1 aus _sheet1_ soll in Zelle B3 von _sheet2_ erscheinen. Der Name der Ethercalc-Tabellenkalkulation im Internet-Dateisystem sei _4eo2j7v62l_  
 
-1. Go to cell B3 in sheet2 
-2. type this formula:`="sheet1"!A1`
+1. Gehe zu Zelle B3 in _sheet2_
+2. Tippe die Formel ˋ='4eo2j7v62l.2'!B2ˊ! ".2" referenziert dabei das zweite Tabellenblatt _sheet2_, der gewählte Name für das Tabellenblatt spielt keine Rolle für die formel! 
   
 ### Color a cell depending of its value (aka Conditional Formating) .
   
